@@ -1,0 +1,171 @@
+/* navbar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: #f5f5ed;
+    color: #333;
+    padding-top: 80px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #03633e;
+    padding: 15px 5%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background: white;
+    border: 1px solid #040c01;
+    border-radius: 30px;
+    padding: 6px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 15px;
+    border-radius: 25px ;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    background: #54e70a;
+    color: #164734;
+}
+.nav-links a.active {
+    background: #54e70a;
+    color: #164734;
+}
+nav .donate-btn a {
+    text-decoration: none;
+    color: #020f0a;
+    border: 1px solid #040c01;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+    background-color:white;
+}
+nav .donate-btn a:hover {
+    background: #54e70a;
+    color: #164734;
+}
+
+/*Body Content*/
+.hero {
+    position: fixed;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 75px);
+    background:
+        linear-gradient(
+            to right,
+            rgba(8, 38, 25, 0.95),
+            rgba(8, 38, 25, 0.75),
+            rgba(8, 38, 25, 0.15)
+        ),
+        url("images/hbi.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+    color: white;
+    z-index: 1;
+}
+.hero-content {
+    max-width: 750px;
+}
+.hero h1 {
+    font-size: 58px;
+    margin-bottom: 15px;
+}
+.hero h1 span {
+    color: #ffc928;
+}
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #ffc928;
+}
+.hero-content > p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 650px;
+}
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+.hero-buttons a {
+    text-decoration: none;
+    padding: 10px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+.learn-btn {
+    background: #ffc928;
+    color: #164734;
+}
+.learn-btn:hover {
+    background: white;
+}
+.hero-buttons .donate-btn {
+    border: 2px solid #ffc928;
+    color: white;
+}
+.hero-buttons .donate-btn:hover {
+    background: #ffc928;
+    color: #164734;
+}
+.hero-stats {
+    display: flex;
+    gap: 55px;
+    margin-top: 55px;
+}
+.hero-stats h3 {
+    font-size: 30px;
+    color: #ffc928;
+}
+@media (max-width: 600px) {
+    .hero {
+        top: 120px;
+        height: calc(100vh - 120px);
+        padding: 25px;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+    .hero h2 {
+        font-size: 23px;
+    }
+    .hero-content > p {
+        font-size: 15px;
+    }
+    .hero-stats {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helping Hands Club | Join Us</title>
+    <link rel="stylesheet" href="join.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            🤝 Helping Hands
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="join.html" class="active">Get Involved</a>
+            <a href="donation.html">Donate</a>
+            <a href="contact.html">Contact</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="donate-btn">
+            <a href="donation.html">Donate Now</a>
+        </div>
+    </nav>
+
+    
+<!-- Hero Section -->
+<header class="hero">
+    <div class="hero-content">
+        <span class="hero-tag">BE THE CHANGE ❤️</span>
+        <h1>Together, We Can Make a Difference</h1>
+        <p>
+            Every helping hand creates hope. Join our mission to support
+            children, elderly people, women and communities in need.
+        </p>
+        <a href="#join-form" class="hero-btn">Become a Volunteer →</a>
+    </div>
+</header>
+
+<!-- Ways to Help -->
+<section class="help-options">
+    <div class="section-title">
+        <span>MAKE AN IMPACT</span>
+        <h2>How Can You Help?</h2>
+        <p>There are many ways to spread kindness and change lives.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-icon">🤝</div>
+            <h3>Volunteer</h3>
+            <p>Spend your time helping children, elderly people and families in need.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💝</div>
+            <h3>Donate</h3>
+            <p>Support food, education, healthcare and essential community needs.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🏢</div>
+            <h3>Become a Partner</h3>
+            <p>Collaborate with us through your company, organization or NGO.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">👵</div>
+            <h3>Elderly Care</h3>
+            <p>Visit old-age homes and provide companionship, care and support.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">👩</div>
+            <h3>Women Empowerment</h3>
+            <p>Help women access education, skill training and employment opportunities.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📅</div>
+            <h3>Join Events</h3>
+            <p>Participate in food drives, health camps and awareness campaigns.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Volunteer Banner -->
+<section class="volunteer-banner">
+    <div>
+        <span>YOUR TIME CAN CHANGE A LIFE</span>
+        <h2>Be the Reason Someone Smiles Today 💚</h2>
+        <p>Join our family of volunteers and turn kindness into action.</p>
+    </div>
+    <a href="#join-form">Join Our Team →</a>
+</section>
+
+<!-- Volunteer Registration -->
+<section class="form-section" id="join-form">
+
+    <div class="section-title">
+        <span>JOIN OUR FAMILY</span>
+        <h2>Volunteer Registration</h2>
+        <p>Fill in your details. Our team will get in touch with you.</p>
+    </div>
+
+    <form id="joinForm">
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input id="name" name="Full Name" type="text"
+                    placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input id="email" name="Email" type="email"
+                    placeholder="Enter your email" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input id="phone" name="Phone" type="tel"
+                    placeholder="Enter your mobile number"
+                    pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="age">Age *</label>
+                <input id="age" name="Age" type="number"
+                    min="16" placeholder="Enter your age" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="interest">Area of Interest *</label>
+            <select id="interest" name="Area of Interest" required>
+                <option value="">Choose your interest</option>
+                <option>Elderly Care</option>
+                <option>Education</option>
+                <option>Food Distribution</option>
+                <option>Healthcare</option>
+                <option>Women Empowerment</option>
+                <option>Community Support</option>
+                <option>General Volunteering</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="availability">Your Availability *</label>
+            <select id="availability" name="Availability" required>
+                <option value="">Select availability</option>
+                <option>Weekdays</option>
+                <option>Weekends</option>
+                <option>Both</option>
+                <option>Occasionally</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="skills">Skills / Experience</label>
+            <textarea id="skills" name="Skills"
+                placeholder="Tell us about your skills or experience..."
+                rows="4"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Why do you want to volunteer?</label>
+            <textarea id="message" name="Message"
+                placeholder="Write something about yourself..."
+                rows="4"></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn">
+            Submit Application →
+        </button>
+
+        <p id="formStatus" aria-live="polite"></p>
+
+    </form>
+</section>
+
+<!-- Volunteer Benefits -->
+<section class="benefits">
+    <div class="section-title">
+        <span>GROW WITH US</span>
+        <h2>Why Volunteer With Us?</h2>
+    </div>
+
+    <div class="benefit-grid">
+        <div>❤️ <h3>Make a Difference</h3>
+            <p>Bring happiness and hope to people.</p>
+        </div>
+
+        <div>🌱 <h3>Learn New Skills</h3>
+            <p>Develop teamwork and leadership skills.</p>
+        </div>
+
+        <div>🤝 <h3>Meet New People</h3>
+            <p>Connect with kind and caring individuals.</p>
+        </div>
+
+        <div>🏆 <h3>Volunteer Certificate</h3>
+            <p>Receive recognition for eligible contributions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Upcoming Events -->
+<section class="events">
+    <div class="section-title">
+        <span>COME BE A PART</span>
+        <h2>Our Community Activities</h2>
+        <p>Our upcoming event schedules will be announced here.</p>
+    </div>
+
+    <div class="event-grid">
+        <div class="event-card">
+            <span>🍲 FOOD DRIVE</span>
+            <h3>Food Distribution</h3>
+            <p>Help distribute meals to hungry families and homeless people.</p>
+        </div>
+
+        <div class="event-card">
+            <span>🏥 HEALTHCARE</span>
+            <h3>Free Health Camp</h3>
+            <p>Support medical checkups and health awareness programs.</p>
+        </div>
+
+        <div class="event-card">
+            <span>📚 EDUCATION</span>
+            <h3>Education Support</h3>
+            <p>Help children with books, learning materials and activities.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+    <div class="section-title">
+        <span>STORIES OF KINDNESS</span>
+        <h2>What Volunteers Say</h2>
+    </div>
+
+    <div class="testimonial-grid">
+        <blockquote>
+            "Volunteering at Helping Hands gave me a new purpose.
+            Seeing people smile makes every effort worthwhile."
+            <strong>— Ananya, Volunteer</strong>
+        </blockquote>
+
+        <blockquote>
+            "Teaching children and helping their education has
+            been one of the most beautiful experiences of my life."
+            <strong>— Rahul, Volunteer</strong>
+        </blockquote>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+    <div class="section-title">
+        <span>NEED HELP?</span>
+        <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <details>
+        <summary>Do I need previous experience?</summary>
+        <p>No. Beginners are welcome and guidance will be provided.</p>
+    </details>
+
+    <details>
+        <summary>Can I volunteer remotely?</summary>
+        <p>Yes. Some educational, awareness and administrative activities can be done online.</p>
+    </details>
+
+    <details>
+        <summary>What is the minimum age?</summary>
+        <p>Volunteers should be at least 16 years old. Younger volunteers need parental consent.</p>
+    </details>
+
+    <details>
+        <summary>How many hours should I volunteer?</summary>
+        <p>Flexible opportunities are available depending on your availability.</p>
+    </details>
+
+    <details>
+        <summary>Will I receive a certificate?</summary>
+        <p>Certificates may be provided for eligible volunteer contributions.</p>
+    </details>
+</section>
+
+<footer class="join-footer">
+    <h2>Kindness Starts With You 💚</h2>
+    <p>Helping Hands Club | Together for a Better Tomorrow</p>
+</footer>
+
+<script src="join.js"></script>
+</body>
+</html>

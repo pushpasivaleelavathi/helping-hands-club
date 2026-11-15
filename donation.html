@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helping Hands Club | Donate</title>
+    <link rel="stylesheet" href="donation.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            🤝 Helping Hands
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="join.html">Get Involved</a>
+            <a href="donation.html" class="active">Donate</a>
+            <a href="contact.html">Contact</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="donate-btn">
+            <a href="donation.html">Donate Now</a>
+        </div>
+    </nav>
+
+    
+<!-- Donation Container -->
+<div class="donation-container">
+
+    <h1>Support Our Cause ❤️</h1>
+    <p>Your kindness can change someone's life. Choose how you would like to help.</p>
+
+    <!-- Donation Type Cards -->
+    <div class="donation-types">
+
+        <div class="donation-type" onclick="showForm('money')">
+            <img src="/images/money.jpeg" alt="Money Donation">
+            <h2>💵 Money Donation</h2>
+        </div>
+
+        <div class="donation-type" onclick="showForm('food')">
+            <img src="/images/food.jpeg" alt="Food Donation">
+            <h2>🍲 Food Donation</h2>
+        </div>
+
+        <div class="donation-type" onclick="showForm('clothes')">
+            <img src="/images/cloths.jpeg" alt="Clothes Donation">
+            <h2>👕 Clothes Donation</h2>
+        </div>
+
+        <div class="donation-type" onclick="showForm('grocery')">
+            <img src="/images/grocery.jpeg" alt="Grocery Donation">
+            <h2>🛒 Grocery Donation</h2>
+        </div>
+
+        <div class="donation-type" onclick="showForm('books')">
+            <img src="/images/books.jpeg" alt="Books Donation">
+            <h2>📚 Books Donation</h2>
+        </div>
+
+        <div class="donation-type" onclick="showForm('elderly')">
+            <img src="images/elder.png" alt="Elderly Care">
+            <h2>👵 Elderly Care</h2>
+        </div>
+
+        <div class="donation-type" onclick="showForm('education')">
+            <img src="/images/childedu.png" alt="Education Support">
+            <h2>🎓 Education Support</h2>
+        </div>
+
+        <div class="donation-type" onclick="showForm('women')">
+            <img src="/images/womenemp.png" alt="Women Empowerment">
+            <h2>👩 Women Empowerment</h2>
+        </div>
+
+        <div class="donation-type" onclick="showForm('healthcare')">
+            <img src="/images/health.png" alt="Healthcare">
+            <h2>🏥 Healthcare</h2>
+        </div>
+
+    </div>
+
+    <!-- Forms Container -->
+    <div class="donation-forms">
+
+        <!-- Money Donation -->
+        <form id="money-form" class="donation-form">
+
+            <h2>💵 Money Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Amount (₹):</label>
+            <input type="number" name="amount" min="1" required>
+
+            <label>Donation Purpose:</label>
+            <select name="purpose" required>
+                <option value="">Select Purpose</option>
+                <option>General Support</option>
+                <option>Elderly Care</option>
+                <option>Education</option>
+                <option>Food Distribution</option>
+                <option>Healthcare</option>
+                <option>Women Empowerment</option>
+                <option>Community Support</option>
+            </select>
+
+            <label>Payment Method:</label>
+            <select name="payment" required>
+                <option value="">Select</option>
+                <option value="UPI">UPI</option>
+                <option value="Bank Transfer">Bank Transfer</option>
+                <option value="Cash">Cash</option>
+                <option value="Card - Payment Gateway">Card - Payment Gateway</option>
+            </select>
+
+            <p class="payment-note">
+                This form records your donation request. Actual payment
+                must be completed through a verified payment method.
+            </p>
+
+            <button type="submit">Submit Donation →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- Food Donation -->
+        <form id="food-form" class="donation-form">
+
+            <h2>🍲 Food Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Food Type:</label>
+            <input type="text" name="foodtype" placeholder="Rice, Vegetables, Meals..." required>
+
+            <label>Quantity (kg):</label>
+            <input type="number" name="quantity" min="1" required>
+
+            <label>Food Condition:</label>
+            <select name="foodcondition" required>
+                <option value="">Select</option>
+                <option>Freshly Prepared Food</option>
+                <option>Packaged Food</option>
+                <option>Raw Food Items</option>
+            </select>
+
+            <label>Pickup Address:</label>
+            <textarea name="address" rows="3" required></textarea>
+
+            <button type="submit">Donate Food →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- Clothes Donation -->
+        <form id="clothes-form" class="donation-form">
+
+            <h2>👕 Clothes Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Clothes Type:</label>
+            <input type="text" name="clothestype" placeholder="Shirts, Pants, Sarees, Blankets..." required>
+
+            <label>Quantity:</label>
+            <input type="number" name="quantity" min="1" required>
+
+            <label>Clothes Condition:</label>
+            <select name="condition" required>
+                <option value="">Select</option>
+                <option>New</option>
+                <option>Good Condition - Washed</option>
+            </select>
+
+            <label>Pickup Address:</label>
+            <textarea name="address" rows="3" required></textarea>
+
+            <button type="submit">Donate Clothes →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- Grocery Donation -->
+        <form id="grocery-form" class="donation-form">
+
+            <h2>🛒 Grocery Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Grocery Items:</label>
+            <input type="text" name="items" placeholder="Rice, Oil, Pulses, Sugar..." required>
+
+            <label>Quantity:</label>
+            <input type="text" name="quantity" placeholder="Example: 10 kg Rice" required>
+
+            <label>Pickup Address:</label>
+            <textarea name="address" rows="3" required></textarea>
+
+            <button type="submit">Donate Grocery →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- Books Donation -->
+        <form id="books-form" class="donation-form">
+
+            <h2>📚 Books Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Books / Stationery Type:</label>
+            <input type="text" name="bookstype" placeholder="Textbooks, Notebooks, Pens..." required>
+
+            <label>Quantity:</label>
+            <input type="number" name="quantity" min="1" required>
+
+            <label>Education Level:</label>
+            <select name="educationlevel" required>
+                <option value="">Select</option>
+                <option>Primary School</option>
+                <option>High School</option>
+                <option>Intermediate</option>
+                <option>College</option>
+                <option>General Reading</option>
+            </select>
+
+            <label>Pickup Address:</label>
+            <textarea name="address" rows="3" required></textarea>
+
+            <button type="submit">Donate Books →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- Elderly Care Donation -->
+        <form id="elderly-form" class="donation-form">
+
+            <h2>👵 Elderly Care Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>What Would You Like to Donate?</label>
+            <select name="elderlyitems" required>
+                <option value="">Select</option>
+                <option>Nutritious Food</option>
+                <option>Blankets and Bedsheets</option>
+                <option>Clothing</option>
+                <option>Walking Sticks and Mobility Aids</option>
+                <option>Hygiene and Personal Care Kits</option>
+                <option>Financial Support for Elderly Care</option>
+            </select>
+
+            <label>Quantity / Donation Details:</label>
+            <textarea name="details" rows="3" placeholder="Mention items, quantity or amount..." required></textarea>
+
+            <label>Pickup Address (if applicable):</label>
+            <textarea name="address" rows="3" placeholder="Enter your address"></textarea>
+
+            <button type="submit">Support Our Elders →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- Education Donation -->
+        <form id="education-form" class="donation-form">
+
+            <h2>🎓 Education Support Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Education Support Type:</label>
+            <select name="educationtype" required>
+                <option value="">Select</option>
+                <option>School Fees Support</option>
+                <option>School Uniforms</option>
+                <option>Books and Notebooks</option>
+                <option>School Bags and Stationery</option>
+                <option>Computers and Learning Equipment</option>
+                <option>Scholarship Support</option>
+            </select>
+
+            <label>Quantity / Donation Details:</label>
+            <textarea name="details" rows="3" placeholder="Mention items, quantity or amount..." required></textarea>
+
+            <label>Pickup Address (if applicable):</label>
+            <textarea name="address" rows="3"></textarea>
+
+            <button type="submit">Support Education →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- Women Empowerment Donation -->
+        <form id="women-form" class="donation-form">
+
+            <h2>👩 Women Empowerment Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>How Would You Like to Support Women?</label>
+            <select name="womensupport" required>
+                <option value="">Select</option>
+                <option>Sewing Machines for Women</option>
+                <option>Tailoring Training Programs</option>
+                <option>Computer and Digital Skills Training</option>
+                <option>Job Placement and Employment Support</option>
+                <option>Vocational Skill Development</option>
+                <option>Self-Employment and Small Business Support</option>
+                <option>Financial Support for Training</option>
+            </select>
+
+            <label>Donation Details:</label>
+            <textarea name="details" rows="3" placeholder="Mention equipment, quantity or amount..." required></textarea>
+
+            <label>Pickup Address (if applicable):</label>
+            <textarea name="address" rows="3"></textarea>
+
+            <button type="submit">Empower Women →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- Healthcare Donation -->
+        <form id="healthcare-form" class="donation-form">
+
+            <h2>🏥 Healthcare Donation</h2>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Healthcare Support Type:</label>
+            <select name="healthtype" required>
+                <option value="">Select</option>
+                <option>Medical Camp Support</option>
+                <option>Medical Equipment</option>
+                <option>First Aid Kits</option>
+                <option>Financial Support for Medical Treatment</option>
+                <option>Patient Nutrition Support</option>
+                <option>Health Awareness Programs</option>
+            </select>
+
+            <label>Donation Details:</label>
+            <textarea name="details" rows="3" placeholder="Mention equipment, quantity or amount..." required></textarea>
+
+            <label>Pickup Address (if applicable):</label>
+            <textarea name="address" rows="3"></textarea>
+
+            <button type="submit">Support Healthcare →</button>
+            <p class="form-status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+</div>
+
+<script src="donation.js"></script>
+
+</body>
+</html>
