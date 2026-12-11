@@ -27,7 +27,7 @@ if (moneyForm) {
                     <div class="payment-option-details">
                         <h3>UPI Payment</h3>
                         <p>Scan the QR code below to complete your payment.</p>
-                        <img src="/images/upi-qr.jpg"
+                        <img src="images/upi-qr.jpg"
                              alt="UPI QR Code"
                              class="upi-qr">
                         <p><b>After completing your payment:</b></p>
