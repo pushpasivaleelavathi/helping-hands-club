@@ -27,7 +27,7 @@ if (moneyForm) {
                     <div class="payment-option-details">
                         <h3>UPI Payment</h3>
                         <p>Scan the QR code below to complete your payment.</p>
-                        <img src="upi-qr.jpg"
+                        <img src="/images/upi-qr.jpg"
                              alt="UPI QR Code"
                              class="upi-qr">
                         <p><b>After completing your payment:</b></p>
@@ -36,7 +36,7 @@ if (moneyForm) {
                             payment and send it to our email address.
                         </p>
                         <p>
-                            <b>Email: YOUR_ACTIVATED_EMAIL@gmail.com</b>
+                            <b>Email: bsivaleela@gmail.com</b>
                         </p>
                         <p>
                             Thank you for supporting Helping Hands! ❤️
